@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "114426167698",
+    "project_id": "ainest-2424a",
+    "storage_bucket": "ainest-2424a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114426167698:android:8774b11e993b1d2152014b",
+        "android_client_info": {
+          "package_name": "com.example.ainest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "114426167698-j9dril60kuq2ttjojf890egke428lsko.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ainest",
+            "certificate_hash": "1d7ce904fbc7adea739cf4804db49880afb73f70"
+          }
+        },
+        {
+          "client_id": "114426167698-qoln46ql3qj2rhqd01rp88ba4m72847g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE5iT7al8dJNiBuKKsiInJQAoHdRM0Bas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "114426167698-qoln46ql3qj2rhqd01rp88ba4m72847g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "114426167698-k1eqv66173tc5t4q3eibl495afcgkma5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ainest"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114426167698:android:207f8592c6147c9652014b",
+        "android_client_info": {
+          "package_name": "com.example.login_signup"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "114426167698-uen1upl52vh2a8icf1bilouquhuekvn5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.login_signup",
+            "certificate_hash": "1d7ce904fbc7adea739cf4804db49880afb73f70"
+          }
+        },
+        {
+          "client_id": "114426167698-qoln46ql3qj2rhqd01rp88ba4m72847g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE5iT7al8dJNiBuKKsiInJQAoHdRM0Bas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "114426167698-qoln46ql3qj2rhqd01rp88ba4m72847g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "114426167698-k1eqv66173tc5t4q3eibl495afcgkma5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ainest"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
